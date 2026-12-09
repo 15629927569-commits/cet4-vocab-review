@@ -2098,5 +2098,105 @@
   "exampleCn": "我们必须确保所有乘客的安全。",
   "frequency": "高频（COCA 约 1100 位，约 78 次/百万词，估算值）",
   "date": "2026-11-28"
+ },
+ {
+  "word": "fail",
+  "phonetic": "/feɪl/",
+  "pos": "v./n.",
+  "meaning": "失败；未能做到；（考试）不及格",
+  "example": "Don't be afraid to fail; learn from your mistakes.",
+  "exampleCn": "不要害怕失败，要从错误中学习。",
+  "frequency": "极高频（COCA 约 700 位，约 115 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "familiar",
+  "phonetic": "/fəˈmɪliə/",
+  "pos": "adj.",
+  "meaning": "熟悉的；常见的；亲近的",
+  "example": "This song sounds familiar to me.",
+  "exampleCn": "这首歌我听着很耳熟。",
+  "frequency": "高频（COCA 约 1100 位，约 78 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "famous",
+  "phonetic": "/ˈfeɪməs/",
+  "pos": "adj.",
+  "meaning": "著名的；出名的",
+  "example": "The city is famous for its beautiful lakes.",
+  "exampleCn": "这座城市以其美丽的湖泊而闻名。",
+  "frequency": "高频（COCA 约 1200 位，约 70 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "fear",
+  "phonetic": "/fɪə/",
+  "pos": "n./v.",
+  "meaning": "害怕；恐惧；（v.）担心",
+  "example": "He has a great fear of speaking in public.",
+  "exampleCn": "他非常害怕在公共场合讲话。",
+  "frequency": "极高频（COCA 约 800 位，约 105 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "feature",
+  "phonetic": "/ˈfiːtʃə/",
+  "pos": "n./v.",
+  "meaning": "特征；特点；（v.）以……为特色",
+  "example": "The phone's best feature is its long battery life.",
+  "exampleCn": "这款手机最大的特点是电池续航时间长。",
+  "frequency": "极高频（COCA 约 900 位，约 95 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "figure",
+  "phonetic": "/ˈfɪɡə/",
+  "pos": "n./v.",
+  "meaning": "数字；人物；身材；（v.）认为；估计",
+  "example": "She is a leading figure in modern art.",
+  "exampleCn": "她是现代艺术的领军人物。",
+  "frequency": "极高频（COCA 约 600 位，约 130 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "finally",
+  "phonetic": "/ˈfaɪnəli/",
+  "pos": "adv.",
+  "meaning": "最后；终于；最终",
+  "example": "After years of hard work, he finally achieved his dream.",
+  "exampleCn": "经过多年的努力，他终于实现了自己的梦想。",
+  "frequency": "极高频（COCA 约 600 位，约 130 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "foreign",
+  "phonetic": "/ˈfɒrɪn/",
+  "pos": "adj.",
+  "meaning": "外国的；外来的；陌生的",
+  "example": "Learning a foreign language opens up a new world.",
+  "exampleCn": "学习一门外语能打开一个新世界。",
+  "frequency": "极高频（COCA 约 800 位，约 105 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "forget",
+  "phonetic": "/fəˈɡet/",
+  "pos": "v.",
+  "meaning": "忘记；遗忘；忘却",
+  "example": "Don't forget to bring your student card tomorrow.",
+  "exampleCn": "明天别忘了带你的学生证。",
+  "frequency": "极高频（COCA 约 600 位，约 130 次/百万词，估算值）",
+  "date": "2026-12-09"
+ },
+ {
+  "word": "fresh",
+  "phonetic": "/freʃ/",
+  "pos": "adj.",
+  "meaning": "新鲜的；清新的；新的",
+  "example": "We should eat more fresh fruit and vegetables.",
+  "exampleCn": "我们应该多吃新鲜的水果和蔬菜。",
+  "frequency": "高频（COCA 约 1000 位，约 85 次/百万词，估算值）",
+  "date": "2026-12-09"
  }
 ]
